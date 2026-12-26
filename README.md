@@ -7,7 +7,7 @@
 <img src="file_00000000b8689211a848f9c8f136a4cc.png" width="150" alt="VKeeps App Icon">
 
 </div>
- <div align="center"> More Than an App. A Better Digital Experience.
+ <div align="center">
 A new way to experience simplicity, creativity
 and technology.</div>
 --
