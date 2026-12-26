@@ -1,9 +1,16 @@
-# VKeeps-App
- 
-<div align="center">
+
 
 #  VKeeps
 
+<div align="center">
+
+<img src="app-icon.png" width="150" alt="VKeeps App Icon">
+
+# VKeeps
+
+### More Than an App. A Better Digital Experience.
+
+</div>
 ### More Than an App. A Better Digital Experience.
 
 A new way to experience simplicity, creativity
