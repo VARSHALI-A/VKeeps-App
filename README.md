@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="app-icon.png" width="150" alt="VKeeps App Icon">
+<img src="file_00000000b8689211a848f9c8f136a4cc.png" width="150" alt="VKeeps App Icon">
 
 </div>
  More Than an App. A Better Digital Experience.
