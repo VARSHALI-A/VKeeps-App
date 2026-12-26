@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="file_00000000b8689211a848f9c8f136a4cc.png" width="150" alt="VKeeps App Icon">
+<img src="file_000000000bbc92089264b30b35662c65.gif" width="150" alt="VKeeps App">
 
 </div>
  <div align="center">
