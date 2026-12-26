@@ -10,7 +10,7 @@
  <div align="center"> More Than an App. A Better Digital Experience.
 A new way to experience simplicity, creativity
 and technology.</div>
-
+--
 
 ![Version](https://img.shields.io/badge/Version-1.0.0-purple)
 ![Platform](https://img.shields.io/badge/Platform-Android-green)
